@@ -1,5 +1,7 @@
 # Responsive HTML Email Template
 
+![Responsive HTML Email Template Preview](./images/hand-coded-email-showcase.jpg)
+
 A hand-coded HTML email template built to handle complex rendering differences across modern and legacy email clients. It demonstrates advanced techniques for responsive layouts, dark mode, Outlook compatibility, interactive content, and graceful fallbacks.
 
 The project has been tested across more than 30 email environments, including Outlook for Windows, Gmail, Apple Mail, Yahoo Mail, and major European webmail platforms.
