@@ -13,7 +13,7 @@
 	<noscript><xml><o:OfficeDocumentSettings xmlns:o="urn:schemas-microsoft-com:office:office"><o:PixelsPerInch>96</o:PixelsPerInch></o:OfficeDocumentSettings><w:WordDocument><w:DontUseAdvancedTypographyReadingMail/></w:WordDocument></xml></noscript>
 <![endif]-->
 <!-- Section: MSO CSS Overrides -->
-<!-- MSO gradient trick (force white text in dark mode) -->
+<!-- D003: MSO gradient trick (force white text in dark mode) -->
 <!--[if gte mso 16]>
 <style>
 	.keep-white {
@@ -23,7 +23,7 @@
 	}
 </style>
 <![endif]-->
-<!-- MSO font fallback (prevents Times New Roman) -->
+<!-- T007: MSO font fallback (prevents Times New Roman) -->
 <!--[if gte mso 9]>
 	<style>
 		td, th, div, p, a, h1, h2, h3, ul, ol, li {font-family: 'Segoe UI', sans-serif; mso-line-height-rule: exactly;}
@@ -31,11 +31,11 @@
 <![endif]-->
 
 <!-- Web Fonts (hidden from Outlook) -->
-<!--[if !mso]><! -->
+<!--[if !mso]><!-->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
-<!-- <![endif]-->
+<!--<![endif]-->
 <style>
 	html, body {margin: 0; padding: 0; border: 0; outline: 0; font-size: 100%; font: inherit; vertical-align: baseline;}
 	body, table, td, a {-webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%;}
@@ -88,7 +88,7 @@
 		.xs-title-20 {font-size: 20px !important; line-height: 24px !important;}
 	}
 </style>
-<!-- Dark mode (@media + [data-ogsc]) -->
+<!-- D001/D002: Dark mode (@media + [data-ogsc]) -->
 <style>
 	:root {color-scheme: light dark; supported-color-schemes: light dark;}
 	@media (prefers-color-scheme: dark) {
@@ -116,7 +116,7 @@
 	u + .body .keep-white {color: rgba(255,255,255,0) !important; background-image: linear-gradient(#ffffff,#ffffff) !important; -webkit-background-clip: text !important; background-clip: text !important;}
 	div > u + .body .keep-white {color: #ffffff !important; -webkit-text-fill-color: #ffffff !important; background-image: none !important;}
 </style>
-<!-- [data-ogsb] Outlook.com backgrounds (isolated style block) -->
+<!-- D004: [data-ogsb] Outlook.com backgrounds (isolated style block) -->
 <style>
 	[data-ogsb] .dm-credential {background-color: #182d30 !important;}
 	[data-ogsb] .dm-light-card {background-color: #1e293b !important; border-color: #334155 !important;}
@@ -130,7 +130,7 @@
 </style>
 
 <!-- Section: Carousel Settings -->
-<!--[if !mso]><! -->
+<!--[if !mso]><!---->
 <style>
 	@media screen and (-webkit-min-device-pixel-ratio: 0) {
 		#car_main_toggle:checked+.car-container {display: block !important; max-height: none !important; overflow: visible !important;}
@@ -217,7 +217,7 @@
 							<td align="center" valign="top">
 								<a href="#" style="color:#000; text-decoration:none;" target="_blank">
 									<img class="xs-hide" src="https://s6.imgcdn.dev/YKIube.png" width="600" height="auto" border="0" style="display:block; max-width:100%; height:auto;" alt="Hero banner image" />
-									<!--[if !mso]><! -->
+									<!--[if !mso]> <!---->
 									<div class="xs-show" align="center" style="display:none; width:0; height:0; font-size:0; line-height:0; mso-hide:all; overflow:hidden;">
 										<img src="https://s6.imgcdn.dev/YKICM0.png" width="0" height="auto" border="0" style="display:block; width:100%; border:0;" alt="Hero banner image mobile" />
 									</div>
@@ -253,7 +253,7 @@
 													<th class="column" width="160" align="center" style="vertical-align:middle;">
 														<a href="#" style="color:#000; text-decoration:none;" target="_blank">
 															<img class="sm-hide" src="https://s6.imgcdn.dev/YKIIzM.png" width="160" height="auto" border="0" style="display:block; max-width:100%;" alt="Decorative illustration" />
-															<!--[if !mso]><! -->
+															<!--[if !mso]> <!---->
 															<div class="sm-show" align="center" style="display:none; width:0; height:0; font-size:0; line-height:0; mso-hide:all; overflow:hidden;">
 																<img src="https://s6.imgcdn.dev/YKINfd.png" width="0" height="auto" border="0" style="display:block; width:210px; border:0;" alt="Decorative illustration mobile" />
 															</div>
@@ -269,7 +269,7 @@
 														<table class="sm-align-center" role="presentation" cellpadding="0" cellspacing="0" style="width:160px;">
 															<tr>
 																<td align="center" style="background-color:#e9b021; background-image:linear-gradient(#e9b021,#e9b021); border-radius:6px; -webkit-border-radius:6px; mso-padding-alt:12px 5px;">
-																	<a href="#test" class="keep-white" style="display:block; padding:12px 5px; font-family:'Roboto', system-ui, -apple-system, 'Segoe UI', sans-serif; font-size:16px; font-weight:700; line-height:normal; color:#ffffff; text-decoration:none;" target="_blank">test btn 1</a>
+																	<a href="#test" class="keep-white" style="display:block; padding:12px 5px; font-family:'Roboto', system-ui, -apple-system, 'Segoe UI', sans-serif; font-size:16px; font-weight:700; line-height:normal; color:#ffffff; text-decoration:none;" target="_blank"><span style="mso-text-raise:2pt;">test btn 1</span></a>
 																</td>
 															</tr>
 														</table>
@@ -317,7 +317,7 @@
 															<tr>
 																<td align="center" style="background-color:#673ab7; background-image:linear-gradient(#673ab7,#673ab7); border-radius:6px; -webkit-border-radius:6px; mso-padding-alt:12px 5px;">
 																	<a href="https://example.com" class="keep-white" style="display:block; padding:12px 5px; font-family:'Roboto', system-ui, -apple-system, 'Segoe UI', sans-serif; font-size:16px; font-weight:700; line-height:normal; color:#ffffff; text-decoration:none;" target="_blank">
-																		test btn 2
+																		<span style="mso-text-raise:2pt;">test btn 2</span>
 																	</a>
 																</td>
 															</tr>
@@ -487,7 +487,7 @@
 														<table class="sm-w-full" role="presentation" cellpadding="0" cellspacing="0" align="center">
 															<tr>
 																<td style="padding:0; font-size:0;">
-																	<!--[if !mso]><! -->
+																	<!--[if !mso]> <!---->
 																	<input id="car_main_toggle" name="car_main_toggle" type="checkbox" style="display:none; max-height:0; visibility:hidden;" checked />
 																	<div class="car-container" style="display:none; max-height:0; overflow:hidden;">
 																		<div id="car_content" aria-live="polite" aria-label="Image carousel">
@@ -554,7 +554,7 @@
 																		</div>
 																	</div>
 																	<!-- <![endif]-->
-																	<!--[if !mso]><! -->
+																	<!--[if !mso]> <!---->
 																	<input id="car_fallback_toggle" name="car_fallback_toggle" type="checkbox" style="display:none; max-height:0; visibility:hidden;" checked />
 																	<!-- <![endif]-->
 																	<div class="fallback">
@@ -563,7 +563,7 @@
 																				<td align="center">
 																					<a href="#" style="color:#000; text-decoration:none;" target="_blank">
 																						<img class="sm-hide" src="https://s6.imgcdn.dev/YKIk5h.png" width="540" height="226" border="0" style="display:block; max-width:100%; height:auto;" alt="Carousel fallback image" />
-																						<!--[if !mso]><! -->
+																						<!--[if !mso]> <!---->
 																						<div class="sm-show" align="center" style="display:none; width:0; height:0; font-size:0; line-height:0; mso-hide:all; overflow:hidden;">
 																							<img src="https://s6.imgcdn.dev/YKInAV.png" width="0" height="auto" border="0" style="display:block; width:100%; border:0;" alt="Carousel fallback image mobile" />
 																						</div>
@@ -588,7 +588,7 @@
 											<table role="presentation" cellpadding="0" cellspacing="0" align="center" style="width:200px;">
 												<tr>
 													<td align="center" style="background-color:#FE670B; background-image:linear-gradient(#FE670B,#FE670B); border-radius:6px; -webkit-border-radius:6px; mso-padding-alt:12px 5px;">
-														<a href="https://example.com" class="keep-white" style="display:block; padding:12px 5px; font-family:'Roboto', system-ui, -apple-system, 'Segoe UI', sans-serif; font-size:16px; font-weight:700; line-height:normal; color:#ffffff; text-decoration:none;" target="_blank">test btn 3</a>
+														<a href="https://example.com" class="keep-white" style="display:block; padding:12px 5px; font-family:'Roboto', system-ui, -apple-system, 'Segoe UI', sans-serif; font-size:16px; font-weight:700; line-height:normal; color:#ffffff; text-decoration:none;" target="_blank"><span style="mso-text-raise:2pt;">test btn 3</span></a>
 													</td>
 												</tr>
 											</table>
@@ -617,7 +617,7 @@
 													<th class="column" width="170" align="center" style="vertical-align:top;">
 														<a href="#" style="color:#000; text-decoration:none;" target="_blank">
 															<img class="sm-card xs-hide" src="https://s6.imgcdn.dev/YKIsgK.png" width="170" height="auto" border="0" style="display:block; width:100%;" alt="Feature 1 image" />
-															<!--[if !mso]><! -->
+															<!--[if !mso]> <!---->
 															<div class="xs-show" align="center" style="display:none; width:0; height:0; font-size:0; line-height:0; mso-hide:all; overflow:hidden;">
 																<img src="https://s6.imgcdn.dev/YKI5No.png" width="0" height="auto" border="0" style="display:block; width:100%; border:0;" alt="Feature 1 image mobile" />
 															</div>
@@ -631,7 +631,7 @@
 													<th class="column" width="170" align="center" style="vertical-align:top;">
 														<a href="#" style="color:#000; text-decoration:none;" target="_blank">
 															<img class="sm-card xs-hide" src="https://s6.imgcdn.dev/YKIKGO.png" width="170" height="auto" border="0" style="display:block; width:100%;" alt="Feature 2 image" />
-															<!--[if !mso]><! -->
+															<!--[if !mso]> <!---->
 															<div class="xs-show" align="center" style="display:none; width:0; height:0; font-size:0; line-height:0; mso-hide:all; overflow:hidden;">
 																<img src="https://s6.imgcdn.dev/YKIPen.png" width="0" height="auto" border="0" style="display:block; width:100%; border:0;" alt="Feature 2 image mobile" />
 															</div>
@@ -645,7 +645,7 @@
 													<th class="column" width="170" align="center" style="vertical-align:top;">
 														<a href="#" style="color:#000; text-decoration:none;" target="_blank">
 															<img class="sm-card xs-hide" src="https://s6.imgcdn.dev/YKIUMg.png" width="170" height="auto" border="0" style="display:block; width:100%;" alt="Feature 3 image" />
-															<!--[if !mso]><! -->
+															<!--[if !mso]> <!---->
 															<div class="xs-show" align="center" style="display:none; width:0; height:0; font-size:0; line-height:0; mso-hide:all; overflow:hidden;">
 																<img src="https://s6.imgcdn.dev/YKIztN.png" width="0" height="auto" border="0" style="display:block; width:100%; border:0;" alt="Feature 3 image mobile" />
 															</div>
@@ -682,7 +682,7 @@
 													<th class="column" width="260" align="left" style="vertical-align:top;">
 														<a href="#" style="color:#000; text-decoration:none;" target="_blank">
 															<img class="sm-hide" src="https://s6.imgcdn.dev/YKI1Dq.png" width="260" height="auto" border="0" style="display:block; width:100%;" alt="Article image" />
-															<!--[if !mso]><! -->
+															<!--[if !mso]> <!---->
 															<div class="sm-show" align="center" style="display:none; width:0; height:0; font-size:0; line-height:0; mso-hide:all; overflow:hidden;">
 																<img src="https://s6.imgcdn.dev/YKI05B.png" width="0" height="auto" border="0" style="display:block; width:100%; border:0;" alt="Article image mobile" />
 															</div>
@@ -700,7 +700,7 @@
 													<th class="column" width="260" align="left" style="vertical-align:top;">
 														<a href="#" style="color:#000; text-decoration:none;" target="_blank">
 															<img class="sm-hide" src="https://s6.imgcdn.dev/YKI7Ou.png" width="260" height="auto" border="0" style="display:block; width:100%;" alt="Article image" />
-															<!--[if !mso]><! -->
+															<!--[if !mso]> <!---->
 															<div class="sm-show" align="center" style="display:none; width:0; height:0; font-size:0; line-height:0; mso-hide:all; overflow:hidden;">
 																<img src="https://s6.imgcdn.dev/YKIBgL.png" width="0" height="auto" border="0" style="display:block; width:100%; border:0;" alt="Article image mobile" />
 															</div>
@@ -769,7 +769,7 @@
 															<tr>
 																<td align="center" style="border:1px solid #9d5588; border-radius:6px; -webkit-border-radius:6px; mso-padding-alt:11px 8px;">
 																	<a href="#test" style="display:block; padding:11px 8px; font-family:'Roboto', system-ui, -apple-system, 'Segoe UI', sans-serif; font-size:16px; font-weight:700; line-height:normal; color:#9d5588; text-decoration:none; mso-line-height-alt:100%;" target="_blank">
-																		test btn 4
+																		<span style="mso-text-raise:2pt;">test btn 4</span>
 																	</a>
 																</td>
 															</tr>
@@ -786,7 +786,7 @@
 															<tr>
 																<td align="center" style="background-color:#2B65D9; background-image:linear-gradient(#2B65D9,#2B65D9); border-radius:6px; -webkit-border-radius:6px; mso-padding-alt:12px 8px;">
 																	<a href="#test" class="keep-white" style="display:block; padding:12px 8px; font-family:'Roboto', system-ui, -apple-system, 'Segoe UI', sans-serif; font-size:16px; font-weight:700; line-height:normal; color:#ffffff; text-decoration:none; mso-line-height-alt:100%;" target="_blank">
-																		test btn 5
+																		<span style="mso-text-raise:2pt;">test btn 5</span>
 																	</a>
 																</td>
 															</tr>
@@ -832,7 +832,7 @@
 																		<tr>
 																			<td align="center" style="background-color:#ff5722; background-image:linear-gradient(#ff5722,#ff5722); border-radius:6px; -webkit-border-radius:6px; mso-padding-alt:12px 8px;">
 																				<a href="#test" class="keep-white" style="display:block; padding:12px 8px; font-family:'Roboto', system-ui, -apple-system, 'Segoe UI', sans-serif; font-size:16px; font-weight:700; line-height:normal; color:#ffffff; text-decoration:none; mso-line-height-alt:100%;" target="_blank">
-																					test btn 6
+																					<span style="mso-text-raise:2pt;">test btn 6</span>
 																				</a>
 																			</td>
 																		</tr>
@@ -844,7 +844,7 @@
 																		<tr>
 																			<td align="center" style="border:1px solid #fff; border-radius:6px; -webkit-border-radius:6px; mso-padding-alt:11px 8px;">
 																				<a href="#test" class="keep-white" style="display:block; padding:11px 8px; font-family:'Roboto', system-ui, -apple-system, 'Segoe UI', sans-serif; font-size:16px; font-weight:700; line-height:normal; color:#ffffff; text-decoration:none; mso-line-height-alt:100%;" target="_blank">
-																					test btn 7
+																					<span style="mso-text-raise:2pt;">test btn 7</span>
 																				</a>
 																			</td>
 																		</tr>
